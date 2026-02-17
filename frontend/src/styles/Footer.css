@@ -1,0 +1,184 @@
+/* ========================= */
+/* LIGHT MODE (DEFAULT) */
+/* ========================= */
+
+.app .footer {
+  background-color: #f9fafb; /* process-section bg */
+  padding: 4rem 2rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* All text default */
+.app .footer,
+.app .footer p,
+.app .footer a,
+.app .footer li {
+  color: #4b5563; /* process description */
+  font-size: 0.95rem;
+}
+
+/* Layout */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  justify-content: space-between;
+}
+
+.footer-left {
+  flex: 1 1 260px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+
+.logo-image {
+  width: 48px;
+}
+
+/* Section titles */
+.footer-links h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #111827; /* process title */
+}
+
+/* Links */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-links a {
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-links a:hover {
+  color: #a855f7; /* process accent */
+}
+
+/* Bottom bar */
+.footer-bottom {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 0.85rem;
+}
+
+.footer-bottom hr {
+  border: none;
+  height: 1px;
+  background-color: #e5e7eb;
+  margin-bottom: 1rem;
+}
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+.app.dark .footer {
+  background-color: #020617; /* process dark bg */
+}
+
+/* All text dark */
+.app.dark .footer,
+.app.dark .footer p,
+.app.dark .footer a,
+.app.dark .footer li {
+  color: #cbd5f5; /* process dark description */
+}
+
+/* Headings dark */
+.app.dark .footer-links h4 {
+  color: #f8fafc; /* process dark title */
+}
+
+/* Hover accent dark */
+.app.dark .footer-links a:hover {
+  color: #c084fc; /* process dark accent */
+}
+
+/* Divider dark */
+.app.dark .footer-bottom hr {
+  background-color: #1e293b;
+}
+/* ========================= */
+/* MOBILE RESPONSIVE FOOTER */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column; /* stack sections vertically */
+    gap: 2rem;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-left {
+    flex: 1 1 100%;
+  }
+
+  .footer-links {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .footer-links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-logo {
+    justify-content: center;
+  }
+
+  .footer-bottom p {
+    font-size: 0.85rem;
+  }
+
+  .footer-bottom hr {
+    margin-bottom: 0.75rem;
+  }
+}
+
+/* ========================= */
+/* EXTRA SMALL SCREENS ≤480px */
+/* ========================= */
+
+@media (max-width: 480px) {
+  .footer-container {
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+  }
+
+  .footer-links h4 {
+    font-size: 0.95rem;
+  }
+
+  .footer-links ul li a {
+    font-size: 0.9rem;
+  }
+
+  .footer-bottom p {
+    font-size: 0.8rem;
+  }
+}

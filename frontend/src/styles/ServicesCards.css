@@ -1,0 +1,148 @@
+/* --- Section Styling --- */
+.services-section {
+  padding: 6rem 2rem;
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  font-family: 'Inter', sans-serif;
+}
+
+.services-section .section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--accent-cyan);
+}
+
+/* --- Grid Layout for Cards --- */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* --- Individual Card --- */
+.service-card {
+  background-color: var(--card-bg);
+  border-radius: 1rem;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Card Titles & Description --- */
+.card-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--accent-purple);
+}
+
+.card-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+/* --- Card Details --- */
+.card-detail h4 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: var(--accent-cyan);
+}
+
+.card-detail ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  color: var(--text-muted);
+}
+
+.card-detail li {
+  margin-bottom: 0.25rem;
+  font-size: 0.95rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .services-section {
+    padding: 4rem 1rem;
+  }
+  .services-section .section-title {
+    font-size: 2rem;
+  }
+}
+
+/* ========================= */
+/* MOBILE RESPONSIVE SERVICES SECTION */
+/* ========================= */
+
+/* Tablet / Small screens */
+@media (max-width: 768px) {
+  .services-section {
+    padding: 4rem 1.5rem;
+  }
+
+  .services-section .section-title {
+    font-size: 2rem;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr; /* single column stack */
+    gap: 1.5rem;
+  }
+
+  .service-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .card-title {
+    font-size: 1.3rem;
+  }
+
+  .card-description {
+    font-size: 0.95rem;
+  }
+
+  .card-detail h4 {
+    font-size: 1.1rem;
+  }
+
+  .card-detail li {
+    font-size: 0.9rem;
+  }
+}
+
+/* Extra small screens ≤480px */
+@media (max-width: 480px) {
+  .services-section {
+    padding: 3rem 1rem;
+  }
+
+  .services-section .section-title {
+    font-size: 1.7rem;
+  }
+
+  .service-card {
+    padding: 1.2rem 0.8rem;
+  }
+
+  .card-title {
+    font-size: 1.2rem;
+  }
+
+  .card-description {
+    font-size: 0.9rem;
+  }
+
+  .card-detail h4 {
+    font-size: 1rem;
+  }
+
+  .card-detail li {
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,366 @@
+/* ========================= */
+/* BASE */
+/* ========================= */
+
+.contact-section {
+  padding: 6rem 1.5rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ========================= */
+/* LIGHT MODE */
+/* ========================= */
+
+.app .contact-section {
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+.app .contact-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.app .contact-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.app .contact-header p {
+  margin-top: 1rem;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* Steps */
+.contact-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.app .contact-step {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 2rem;
+  border-radius: 1rem;
+  text-align: center;
+}
+
+.app .contact-step-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #a855f7;
+  margin-bottom: 0.5rem;
+}
+
+.app .contact-step h3 {
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.app .contact-step p {
+  color: #4b5563;
+}
+
+/* ========================= */
+/* FORM */
+/* ========================= */
+
+.contact-form-box {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.contact-form-box h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.contact-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.contact-form.full {
+  grid-column: span 2;
+}
+
+.contact-form label {
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  grid-column: span 2;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 0.9rem;
+  border-radius: 0.6rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #1d4ed8;
+}
+
+/* ========================= */
+/* FAQ */
+/* ========================= */
+
+.contact-faq {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.contact-faq h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.app .faq-item {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+}
+
+.app .faq-item p {
+  color: #4b5563;
+  margin-top: 0.4rem;
+}
+
+/* ========================= */
+/* CLOSING */
+/* ========================= */
+
+.contact-closing {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.contact-closing p:first-child {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.contact-closing p:last-child {
+  color: #4b5563;
+  margin-top: 0.3rem;
+}
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+.app.dark .contact-section {
+  background-color: #020617;
+  color: #f8fafc;
+}
+
+.app.dark .contact-header p,
+.app.dark .contact-step p,
+.app.dark .faq-item p,
+.app.dark .contact-closing p:last-child {
+  color: #cbd5f5;
+}
+
+.app.dark .contact-step,
+.app.dark .contact-form-box,
+.app.dark .faq-item {
+  background-color: #020617;
+  border: 1px solid #1e293b;
+}
+
+.app.dark input,
+.app.dark select,
+.app.dark textarea {
+  background-color: #020617;
+  border: 1px solid #334155;
+  color: #f8fafc;
+}
+
+.app.dark .contact-step-number {
+  color: #c084fc;
+}
+
+.app.dark button {
+  background-color: #00f2ff;
+  color: #020617;
+}
+
+.app.dark button:hover {
+  background-color: #00cbd6;
+}
+/* ========================= */
+/* MOBILE RESPONSIVE CONTACT SECTION */
+/* ========================= */
+
+@media (max-width: 768px) {
+  /* Section padding */
+  .contact-section {
+    padding: 4rem 3%;
+  }
+
+  /* Header */
+  .contact-header h2 {
+    font-size: 2rem;
+  }
+
+  .contact-header p {
+    font-size: 1rem;
+    margin-top: 0.8rem;
+  }
+
+  /* Steps */
+  .contact-steps {
+    grid-template-columns: 1fr; /* stack vertically */
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .contact-step {
+    padding: 1.5rem;
+  }
+
+  .contact-step-number {
+    font-size: 1.6rem;
+  }
+
+  .contact-step h3 {
+    font-size: 1.2rem;
+  }
+
+  .contact-step p {
+    font-size: 0.95rem;
+  }
+
+  /* Form */
+  .contact-form-box {
+    padding: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .contact-form {
+    grid-template-columns: 1fr; /* single column form */
+    gap: 1rem;
+  }
+
+  .contact-form.full {
+    grid-column: span 1;
+  }
+
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    font-size: 0.95rem;
+  }
+
+  .contact-form button {
+    grid-column: span 1;
+    padding: 0.8rem;
+    font-size: 0.95rem;
+  }
+
+  /* FAQ */
+  .contact-faq {
+    padding: 0 0;
+  }
+
+  .contact-faq h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .faq-item {
+    padding: 1rem;
+  }
+
+  .faq-item p {
+    font-size: 0.95rem;
+  }
+
+  /* Closing */
+  .contact-closing p:first-child {
+    font-size: 1rem;
+  }
+
+  .contact-closing p:last-child {
+    font-size: 0.9rem;
+  }
+}
+
+/* ========================= */
+/* EXTRA SMALL SCREENS ≤480px */
+/* ========================= */
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 3rem 3%;
+  }
+
+  .contact-header h2 {
+    font-size: 1.7rem;
+  }
+
+  .contact-header p {
+    font-size: 0.95rem;
+  }
+
+  .contact-step-number {
+    font-size: 1.4rem;
+  }
+
+  .contact-step h3 {
+    font-size: 1.1rem;
+  }
+
+  .contact-step p,
+  .faq-item p,
+  .contact-closing p:last-child {
+    font-size: 0.9rem;
+  }
+
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea,
+  .contact-form button {
+    font-size: 0.9rem;
+  }
+
+  .contact-form-box {
+    padding: 1.5rem;
+  }
+
+  .faq-item {
+    padding: 0.9rem;
+  }
+
+  .contact-closing p:first-child {
+    font-size: 0.95rem;
+  }
+}

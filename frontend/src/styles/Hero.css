@@ -1,0 +1,184 @@
+/* ========================= */
+/* LIGHT MODE (DEFAULT) */
+/* ========================= */
+
+.app .hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+  background: linear-gradient(135deg, #f9fafb, #eef2ff);
+  color: #111827;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.app .hero h1 {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  color: #111827;
+}
+
+.app .hero h1 span {
+  color: #a855f7; /* process accent */
+}
+
+.app .hero p {
+  margin: 20px 0 40px;
+  font-size: 1.1rem;
+  color: #4b5563;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 14px 28px;
+  font-size: 1rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Primary */
+.app .btn-primary {
+  background: #a855f7;
+  color: #ffffff;
+}
+
+.app .btn-primary:hover {
+  background: #9333ea;
+}
+
+/* Secondary */
+.app .btn-secondary {
+  border: 1px solid #a855f7;
+  color: #a855f7;
+}
+
+.app .btn-secondary:hover {
+  background: #a855f7;
+  color: #ffffff;
+}
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+.app.dark .hero {
+  background: linear-gradient(135deg, #0e1217, #15191e);
+  color: #ffffff;
+}
+
+.app.dark .hero h1 {
+  color: #f8fafc;
+}
+
+.app.dark .hero h1 span {
+  color: #00f2ff;
+}
+
+.app.dark .hero p {
+  color: #8a8f98;
+}
+
+/* Dark buttons */
+.app.dark .btn-primary {
+  background: #00f2ff;
+  color: #0e1217;
+}
+
+.app.dark .btn-primary:hover {
+  background: #00cbd6;
+}
+
+.app.dark .btn-secondary {
+  border: 1px solid #00f2ff;
+  color: #00f2ff;
+}
+
+.app.dark .btn-secondary:hover {
+  background: #00f2ff;
+  color: #0e1217;
+}
+/* ========================= */
+/* MOBILE RESPONSIVE HERO */
+/* ========================= */
+
+@media (max-width: 768px) {
+  /* Hero Section */
+  .app .hero {
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 5%; /* reduce horizontal padding */
+    min-height: auto;
+    text-align: center;
+  }
+
+  /* Hero Content */
+  .hero-content {
+    max-width: 100%;
+  }
+
+  /* Hero Heading */
+  .app .hero h1 {
+    font-size: 2rem; /* smaller for mobile */
+    line-height: 1.3;
+  }
+
+  /* Hero Accent Span */
+  .app .hero h1 span {
+    font-size: 2rem;
+  }
+
+  /* Hero Paragraph */
+  .app .hero p {
+    font-size: 1rem;
+    margin: 15px 0 25px;
+  }
+
+  /* Hero Buttons */
+  .hero-buttons {
+    flex-direction: column; /* stack buttons vertically */
+    gap: 15px; /* smaller gap */
+    align-items: center;
+  }
+
+  .btn {
+    width: 100%; /* full width buttons for mobile */
+    text-align: center;
+    padding: 12px 0; /* slightly smaller padding */
+    font-size: 1rem;
+  }
+}
+
+/* ========================= */
+/* EXTRA SMALL SCREENS (≤480px) */
+/* ========================= */
+@media (max-width: 480px) {
+  .app .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .app .hero h1 span {
+    font-size: 1.6rem;
+  }
+
+  .app .hero p {
+    font-size: 0.95rem;
+    margin: 12px 0 20px;
+  }
+
+  .btn {
+    padding: 10px 0;
+    font-size: 0.95rem;
+  }
+}

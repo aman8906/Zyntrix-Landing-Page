@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "tailwindcss";
+/* Global Styling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white dark:bg-[#0B0F1A] text-gray-900 dark:text-white;
+}
+
+/* Reusable navbar link */
+.nav-link {
+  @apply text-gray-700 dark:text-gray-200 hover:text-blue-600 transition;
+}
