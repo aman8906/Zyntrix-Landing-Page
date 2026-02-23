@@ -1,85 +1,102 @@
-/* ========================= */
-/* LIGHT MODE (DEFAULT) */
-/* ========================= */
+/* =========================
+   HERO – BASE
+========================= */
 
 .app .hero {
   min-height: 100vh;
   display: flex;
   align-items: center;
-  padding: 0 8%;
+  justify-content: center;
+
+  /* spacing fix for navbar */
+  padding: 6rem 8% 4rem;
+
   background: linear-gradient(135deg, #f9fafb, #eef2ff);
   color: #111827;
+
   transition: background 0.3s ease, color 0.3s ease;
 }
 
 .hero-content {
-  max-width: 700px;
+  max-width: 720px;
+  width: 100%;
 }
+
+/* =========================
+   HEADING
+========================= */
 
 .app .hero h1 {
   font-size: 3.5rem;
   line-height: 1.2;
-  color: #111827;
+  font-weight: 800;
 }
 
 .app .hero h1 span {
-  color: #a855f7; /* process accent */
+  color: #a855f7;
 }
 
+/* =========================
+   PARAGRAPH
+========================= */
+
 .app .hero p {
-  margin: 20px 0 40px;
+  margin: 1.5rem 0 2.5rem;
   font-size: 1.1rem;
   color: #4b5563;
 }
 
-/* Buttons */
+/* =========================
+   BUTTONS
+========================= */
+
 .hero-buttons {
   display: flex;
-  gap: 20px;
+  gap: 1.25rem;
   flex-wrap: wrap;
 }
 
+/* base */
 .btn {
   padding: 14px 28px;
   font-size: 1rem;
   border-radius: 6px;
-  text-decoration: none;
   font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
   transition: all 0.3s ease;
 }
 
-/* Primary */
+/* primary */
 .app .btn-primary {
-  background: #a855f7;
+  background-color: #a855f7;
   color: #ffffff;
+  border: none;
 }
 
 .app .btn-primary:hover {
-  background: #9333ea;
+  background-color: #9333ea;
 }
 
-/* Secondary */
+/* secondary */
 .app .btn-secondary {
   border: 1px solid #a855f7;
   color: #a855f7;
+  background: transparent;
 }
 
 .app .btn-secondary:hover {
-  background: #a855f7;
+  background-color: #a855f7;
   color: #ffffff;
 }
 
-/* ========================= */
-/* DARK MODE */
-/* ========================= */
+/* =========================
+   DARK MODE (FIXED)
+========================= */
 
 .app.dark .hero {
   background: linear-gradient(135deg, #0e1217, #15191e);
   color: #ffffff;
-}
-
-.app.dark .hero h1 {
-  color: #f8fafc;
 }
 
 .app.dark .hero h1 span {
@@ -87,98 +104,68 @@
 }
 
 .app.dark .hero p {
-  color: #8a8f98;
+  color: #9ca3af;
 }
 
-/* Dark buttons */
 .app.dark .btn-primary {
-  background: #00f2ff;
+  background-color: #00f2ff;
   color: #0e1217;
 }
 
 .app.dark .btn-primary:hover {
-  background: #00cbd6;
+  background-color: #00cbd6;
 }
 
 .app.dark .btn-secondary {
-  border: 1px solid #00f2ff;
+  border-color: #00f2ff;
   color: #00f2ff;
 }
 
 .app.dark .btn-secondary:hover {
-  background: #00f2ff;
+  background-color: #00f2ff;
   color: #0e1217;
 }
-/* ========================= */
-/* MOBILE RESPONSIVE HERO */
-/* ========================= */
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
 
 @media (max-width: 768px) {
-  /* Hero Section */
   .app .hero {
-    flex-direction: column;
-    justify-content: center;
-    padding: 60px 5%; /* reduce horizontal padding */
-    min-height: auto;
+    min-height: calc(100vh - 64px); /* navbar height */
+    padding: 6rem 1.25rem 3rem;
     text-align: center;
   }
 
-  /* Hero Content */
-  .hero-content {
-    max-width: 100%;
-  }
-
-  /* Hero Heading */
   .app .hero h1 {
-    font-size: 2rem; /* smaller for mobile */
+    font-size: 2.1rem;
     line-height: 1.3;
   }
 
-  /* Hero Accent Span */
-  .app .hero h1 span {
-    font-size: 2rem;
-  }
-
-  /* Hero Paragraph */
   .app .hero p {
     font-size: 1rem;
-    margin: 15px 0 25px;
+    margin: 1.2rem 0 2rem;
   }
 
-  /* Hero Buttons */
   .hero-buttons {
-    flex-direction: column; /* stack buttons vertically */
-    gap: 15px; /* smaller gap */
+    flex-direction: column;
     align-items: center;
   }
 
   .btn {
-    width: 100%; /* full width buttons for mobile */
-    text-align: center;
-    padding: 12px 0; /* slightly smaller padding */
-    font-size: 1rem;
+    width: 100%;
+    max-width: 320px;
+    padding: 12px 0;
   }
 }
 
-/* ========================= */
-/* EXTRA SMALL SCREENS (≤480px) */
-/* ========================= */
+/* EXTRA SMALL */
 @media (max-width: 480px) {
   .app .hero h1 {
-    font-size: 1.6rem;
-  }
-
-  .app .hero h1 span {
-    font-size: 1.6rem;
+    font-size: 1.75rem;
   }
 
   .app .hero p {
-    font-size: 0.95rem;
-    margin: 12px 0 20px;
-  }
-
-  .btn {
-    padding: 10px 0;
     font-size: 0.95rem;
   }
 }

@@ -1,0 +1,228 @@
+/* =========================
+   BASE RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+/* =========================
+   LOGO
+========================= */
+.navbar-logo img {
+  height: 48px;
+  width: auto;
+  display: block;
+  transition: filter 0.3s ease;
+}
+
+/* 🌙 DARK MODE → LOGO WHITE */
+.dark .navbar-logo img {
+  filter: invert(1) brightness(2);
+}
+/* =========================
+   NAVBAR WRAPPER
+========================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  color: #111827;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.navbar.dark {
+  background: #0b0f1a;
+  color: #ffffff;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 16px;
+}
+
+.navbar-inner {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* =========================
+   LOGO
+========================= */
+.navbar-logo img {
+  height: 48px;
+  width: auto;
+}
+
+/* =========================
+   DESKTOP MENU
+========================= */
+.navbar-menu {
+  display: flex;
+  gap: 32px;
+}
+
+.navbar-menu a {
+  font-size: 15px;
+  font-weight: 500;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+.navbar-menu a:hover {
+  color: #2563eb;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* =========================
+   DARK MODE TOGGLE
+========================= */
+.theme-toggle {
+  width: 56px;
+  height: 28px;
+  background: #d1d5db;
+  border-radius: 999px;
+  border: none;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.theme-toggle.active {
+  background: #374151;
+}
+
+.toggle-thumb {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #f59e0b;
+  transition: transform 0.3s ease;
+}
+
+.theme-toggle.active .toggle-thumb {
+  transform: translateX(28px);
+  color: #e5e7eb;
+}
+
+/* =========================
+   START BUTTON
+========================= */
+.start-btn {
+  padding: 8px 18px;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.start-btn:hover {
+  background: #1e40af;
+}
+
+.start-btn.full {
+  width: 100%;
+  text-align: center;
+}
+
+/* =========================
+   HAMBURGER
+========================= */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 2px;
+  width: 100%;
+  background: currentColor;
+  transition: all 0.3s ease;
+}
+
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
+
+/* =========================
+   MOBILE MENU
+========================= */
+.mobile-menu {
+  background: #ffffff;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  border-top: 1px solid #e5e7eb;
+}
+
+.mobile-menu.dark {
+  background: #0b0f1a;
+  border-color: #1f2937;
+}
+
+.mobile-menu a {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .navbar-menu,
+  .navbar-actions {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}

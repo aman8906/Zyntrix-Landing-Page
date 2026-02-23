@@ -1,134 +1,159 @@
-/* ===============================
-   WHY US – LIGHT MODE (existing)
-   =============================== */
+/* ========================= */
+/* BASE */
+/* ========================= */
 
 .why-us-section {
   padding: 6rem 2rem;
-  background-color: #ffffff;
   text-align: center;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .why-us-section .section-title {
-  font-size: 2.5rem;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
   font-weight: 700;
   margin-bottom: 3rem;
-  color: #111827;
 }
+
+/* ========================= */
+/* GRID */
+/* ========================= */
 
 .why-us-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 2rem;
 }
 
+/* ========================= */
+/* CARD */
+/* ========================= */
+
 .why-us-card {
-  background-color: #f3f4f6;
   padding: 2rem;
   border-radius: 1rem;
-  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.why-us-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-}
+/* ========================= */
+/* CONTENT */
+/* ========================= */
 
-.card-title {
-  font-size: 1.4rem;
+.why-us-card .card-title {
+  font-size: 1.35rem;
   font-weight: 600;
-  margin-bottom: 0.8rem;
-  color: #a855f7;
+  margin-bottom: 0.6rem;
 }
 
-.card-description {
-  font-size: 1rem;
-  color: #4b5563;
+.why-us-card .card-description {
+  font-size: 0.95rem;
   line-height: 1.6;
 }
 
-/* ===============================
-   WHY US – DARK MODE (ADDED)
-   =============================== */
+/* ========================= */
+/* LIGHT MODE */
+/* ========================= */
 
-.dark .why-us-section {
-  background-color: #020617; /* dark slate */
+.app .why-us-section {
+  background-color: #ffffff;
+  color: #111827;
 }
 
-.dark .why-us-section .section-title {
+.app .why-us-section .section-title {
+  color: #111827;
+}
+
+.app .why-us-card {
+  background-color: #f3f4f6;
+}
+
+.app .why-us-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.1);
+}
+
+.app .card-title {
+  color: #a855f7;
+}
+
+.app .card-description {
+  color: #4b5563;
+}
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+.app.dark .why-us-section {
+  background-color: #020617;
   color: #f8fafc;
 }
 
-.dark .why-us-card {
+.app.dark .why-us-section .section-title {
+  color: #f8fafc;
+}
+
+.app.dark .why-us-card {
   background-color: #020617;
   border: 1px solid #1e293b;
-  box-shadow: none;
 }
 
-.dark .why-us-card:hover {
-  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+.app.dark .why-us-card:hover {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
 }
 
-.dark .card-title {
-  color: #c084fc; /* lighter purple for dark bg */
+.app.dark .card-title {
+  color: #c084fc;
 }
 
-.dark .card-description {
+.app.dark .card-description {
   color: #cbd5f5;
 }
+
 /* ========================= */
-/* MOBILE RESPONSIVE WHY US SECTION */
+/* MOBILE (≤768px) */
 /* ========================= */
 
-/* Tablet / small screens */
 @media (max-width: 768px) {
   .why-us-section {
-    padding: 4rem 2rem;
-  }
-
-  .why-us-section .section-title {
-    font-size: 2rem;
-    margin-bottom: 2rem;
+    padding: 4rem 5%;
   }
 
   .why-us-grid {
-    grid-template-columns: 1fr; /* stack cards vertically */
+    grid-template-columns: 1fr;
     gap: 1.5rem;
   }
 
   .why-us-card {
-    padding: 1.5rem;
+    padding: 1.6rem;
   }
 
-  .card-title {
+  .why-us-card .card-title {
     font-size: 1.2rem;
   }
 
-  .card-description {
+  .why-us-card .card-description {
     font-size: 0.95rem;
   }
 }
 
-/* Extra small screens ≤480px */
+/* ========================= */
+/* EXTRA SMALL (≤480px) */
+/* ========================= */
+
 @media (max-width: 480px) {
   .why-us-section {
-    padding: 3rem 1.5rem;
-  }
-
-  .why-us-section .section-title {
-    font-size: 1.7rem;
-    margin-bottom: 1.5rem;
+    padding: 3rem 5%;
   }
 
   .why-us-card {
-    padding: 1.2rem;
+    padding: 1.3rem;
   }
 
-  .card-title {
+  .why-us-card .card-title {
     font-size: 1.1rem;
   }
 
-  .card-description {
+  .why-us-card .card-description {
     font-size: 0.9rem;
   }
 }

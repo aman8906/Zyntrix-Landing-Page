@@ -1,3 +1,7 @@
+/* ========================= */
+/* BASE */
+/* ========================= */
+
 .process-section {
   padding: 6rem 2rem;
   background-color: #f9fafb;
@@ -6,52 +10,66 @@
 }
 
 .process-section .section-title {
-  font-size: 2.5rem;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
   font-weight: 700;
   margin-bottom: 3rem;
   color: #111827;
 }
 
+/* ========================= */
+/* GRID */
+/* ========================= */
+
 .process-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 2rem;
 }
 
+/* ========================= */
+/* CARD */
+/* ========================= */
+
 .process-step {
-  background: #ffffff;
+  background-color: #ffffff;
   padding: 2rem;
   border-radius: 1rem;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .process-step:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.1);
 }
 
+/* Content */
 .step-number {
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   font-weight: 700;
   color: #a855f7;
-  margin-bottom: 1rem;
+  margin-bottom: 0.8rem;
 }
 
 .step-title {
-  font-size: 1.4rem;
+  font-size: 1.3rem;
   font-weight: 600;
-  margin-bottom: 0.8rem;
+  margin-bottom: 0.6rem;
   color: #111827;
 }
 
 .step-description {
-  font-size: 1rem;
+  font-size: 0.95rem;
   color: #4b5563;
   line-height: 1.6;
 }
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
 .dark .process-section {
-  background-color: #020617; /* deep dark */
+  background-color: #020617;
 }
 
 .dark .process-section .section-title {
@@ -65,7 +83,7 @@
 }
 
 .dark .process-step:hover {
-  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
 }
 
 .dark .step-number {
@@ -79,59 +97,53 @@
 .dark .step-description {
   color: #cbd5f5;
 }
+
 /* ========================= */
-/* MOBILE RESPONSIVE PROCESS SECTION */
+/* MOBILE (≤768px) */
 /* ========================= */
 
 @media (max-width: 768px) {
   .process-section {
-    padding: 4rem 3%;
+    padding: 4rem 5%;
   }
 
   .process-section .section-title {
-    font-size: 2rem;
     margin-bottom: 2rem;
   }
 
   .process-grid {
-    grid-template-columns: 1fr; /* stack steps vertically */
+    grid-template-columns: 1fr;
     gap: 1.5rem;
   }
 
   .process-step {
-    padding: 1.5rem;
+    padding: 1.6rem;
   }
 
   .step-number {
-    font-size: 1.3rem;
+    font-size: 1.25rem;
   }
 
   .step-title {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
   }
 
   .step-description {
     font-size: 0.95rem;
-    line-height: 1.5;
   }
 }
 
 /* ========================= */
-/* EXTRA SMALL SCREENS ≤480px */
+/* EXTRA SMALL (≤480px) */
 /* ========================= */
 
 @media (max-width: 480px) {
   .process-section {
-    padding: 3rem 3%;
-  }
-
-  .process-section .section-title {
-    font-size: 1.7rem;
-    margin-bottom: 1.5rem;
+    padding: 3rem 5%;
   }
 
   .process-step {
-    padding: 1.2rem;
+    padding: 1.3rem;
   }
 
   .step-number {

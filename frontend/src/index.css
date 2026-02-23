@@ -1,17 +1,266 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-@import "tailwindcss";
-/* Global Styling */
-html {
-  scroll-behavior: smooth;
+/* ===============================
+   GLOBAL RESET
+================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Arial, sans-serif;
+}
+
+/* ===============================
+   THEME VARIABLES
+================================ */
+
+.app {
+  /* backgrounds */
+  --bg-main: #ffffff;
+  --bg-hero: linear-gradient(135deg, #f9fafb, #eef2ff);
+
+  /* card */
+  --card-bg: #ffffff;
+  --card-border: #e5e7eb;
+
+  /* text */
+  --text-primary: #111827;
+  --text-muted: #6b7280;
+
+  /* accent */
+  --accent-purple: #a855f7;
+  --accent-cyan: #00f2ff;
+}
+
+.app.dark {
+  --bg-main: #0e1217;
+  --bg-hero: linear-gradient(135deg, #0e1217, #15191e);
+
+  --card-bg: #15191e;
+  --card-border: #1e293b;
+
+  --text-primary: #ffffff;
+  --text-muted: #8a8f98;
+}
+
+/* ===============================
+   BODY
+================================ */
 
 body {
-  @apply bg-white dark:bg-[#0B0F1A] text-gray-900 dark:text-white;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
 }
 
-/* Reusable navbar link */
-.nav-link {
-  @apply text-gray-700 dark:text-gray-200 hover:text-blue-600 transition;
+/* ===============================
+   LOGO COLOR FIX
+================================ */
+
+.navbar-logo img,
+.footer-logo img {
+  width: 160px;
+  transition: filter 0.3s ease;
+}
+
+.app.dark .navbar-logo img,
+.app.dark .footer-logo img {
+  filter: invert(100%);
+}
+
+/* ===============================
+   HERO SECTION
+================================ */
+
+.hero {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 8% 4rem;
+  background: var(--bg-hero);
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 720px;
+  width: 100%;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: var(--accent-purple);
+}
+
+.app.dark .hero h1 span {
+  color: var(--accent-cyan);
+}
+
+.hero p {
+  margin: 1.5rem 0 2.5rem;
+  font-size: 1.05rem;
+  color: var(--text-muted);
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+.hero-buttons {
+  display: flex;
+  gap: 1.25rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--accent-purple);
+  color: #ffffff;
+}
+
+.app.dark .btn-primary {
+  background: var(--accent-cyan);
+  color: #0e1217;
+}
+
+.btn-secondary {
+  border: 1px solid var(--accent-purple);
+  color: var(--accent-purple);
+}
+
+.app.dark .btn-secondary {
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+}
+
+.btn-secondary:hover,
+.btn-primary:hover {
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   SERVICES SECTION
+================================ */
+
+.services-section {
+  padding: 6rem 2rem;
+}
+
+.section-title {
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin-bottom: 3rem;
+  color: var(--accent-cyan);
+}
+
+/* ===============================
+   CARD GRID
+================================ */
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+/* ===============================
+   CARD
+================================ */
+
+.service-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent-purple);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+}
+
+.app.dark .service-card:hover {
+  border-color: var(--accent-cyan);
+}
+
+/* ===============================
+   CARD CONTENT
+================================ */
+
+.card-title {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: var(--accent-purple);
+}
+
+.card-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+/* ===============================
+   FOOTER
+================================ */
+
+.footer-container {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 5.5rem 1.25rem 3rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .services-section {
+    padding: 4rem 5%;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.75rem;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
 }

@@ -1,21 +1,71 @@
+/* ========================= */
+/* GLOBAL CONTAINER */
+/* ========================= */
+
 .container {
   width: 100%;
   max-width: 1200px;
-  margin: auto;
-  padding: 80px 20px;
+  margin-inline: auto;
+  padding: 5rem 1.25rem; /* responsive padding */
 }
 
+/* ========================= */
+/* BUTTON */
+/* ========================= */
+
 .btn {
-  padding: 14px 28px;
-  border-radius: 6px;
-  background: var(--primary);
-  color: white;
+  padding: 0.875rem 1.75rem; /* scalable */
+  border-radius: 0.5rem;
+  background-color: var(--primary);
+  color: #ffffff;
   border: none;
   cursor: pointer;
   font-weight: 600;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, transform 0.15s ease;
 }
 
+.btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+/* ========================= */
+/* SECTION TITLE */
+/* ========================= */
+
 .section-title {
-  font-size: 36px;
-  margin-bottom: 20px;
+  font-size: clamp(1.75rem, 4vw, 2.25rem); /* responsive heading */
+  margin-bottom: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* ========================= */
+/* MOBILE ADJUSTMENTS */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .container {
+    padding: 4rem 1rem;
+  }
+
+  .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 3rem 0.9rem;
+  }
+
+  .section-title {
+    margin-bottom: 1rem;
+  }
 }
